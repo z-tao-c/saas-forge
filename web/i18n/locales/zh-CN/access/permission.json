@@ -1,0 +1,134 @@
+{
+  "permission": {
+    "title": "权限",
+    "entity": "权限",
+    "roleBindings": "{name} 权限绑定",
+    "selectRoleHint": "选择角色以查看权限。",
+    "noRoleSelected": "未选择角色。",
+    "loading": "正在加载权限...",
+    "empty": "暂无权限",
+    "emptyForRole": "该角色暂无权限。",
+    "previewFromRoles": "权限预览（来自角色）",
+    "management": {
+      "searchPlaceholder": "搜索编码或分类"
+    },
+    "detail": {
+      "title": "权限详情",
+      "selectPermission": "请选择权限",
+      "basicInfo": "基础信息"
+    },
+    "actions": {
+      "batchDelete": "批量删除",
+      "deleteSelected": "删除所选",
+      "deletePermission": "删除权限",
+      "savePermissions": "保存权限"
+    },
+    "assignment": {
+      "title": "分配权限",
+      "titleWithRole": "为 {name} 分配权限",
+      "searchPlaceholder": "搜索编码或分类",
+      "allCategories": "全部分类",
+      "permissionCount": "共 {total} 个权限",
+      "selectPage": "选择当前页",
+      "unselectPage": "取消选择当前页",
+      "empty": "暂无权限。",
+      "selectedCount": "已选择（{count}）",
+      "noSelected": "未选择权限。",
+      "selectionHint": "搜索、筛选和翻页时会保留选择。"
+    },
+    "confirm": {
+      "deleteTitle": "确认移除权限",
+      "deleteSelectedMessage": "从该角色移除 {count} 个权限绑定？",
+      "deleteMessage": "从该角色移除 {name}？"
+    },
+    "notice": {
+      "permissionsRemoved": "所选权限已移除。",
+      "permissionRemoved": "权限已移除。",
+      "rolePermissionsUpdated": "角色权限已更新。"
+    },
+    "validation": {
+      "listLoadFailed": "权限列表加载失败。",
+      "identityInvalid": "权限标识无效。",
+      "selectRoleBeforeAdding": "添加权限前请先选择角色。",
+      "selectPermissionBeforeBatchDelete": "批量删除前请至少选择一个权限。",
+      "selectRoleBeforeBatchDelete": "批量删除前请先选择角色。",
+      "selectRoleBeforeDeleting": "删除权限前请先选择角色。"
+    },
+    "name": "名称",
+    "displayName": "名称",
+    "code": "编码",
+    "category": "分类",
+    "description": "描述",
+    "createdAt": "创建时间",
+    "updatedAt": "更新时间",
+    "action": "操作",
+    "categories": {
+      "audit": "审计",
+      "permission": "权限",
+      "role": "角色",
+      "user": "用户"
+    },
+    "codes": {
+      "user_create": {
+        "name": "创建用户",
+        "description": "允许创建用户。"
+      },
+      "user_read": {
+        "name": "查看用户",
+        "description": "允许查看用户列表、用户资料和访问分配。"
+      },
+      "user_update": {
+        "name": "更新用户",
+        "description": "允许更新用户资料。"
+      },
+      "user_update_status": {
+        "name": "更新用户状态",
+        "description": "允许启用、禁用、锁定和解锁用户。"
+      },
+      "user_delete": {
+        "name": "删除用户",
+        "description": "允许删除用户。"
+      },
+      "user_role_read": {
+        "name": "查看用户角色",
+        "description": "允许查看用户与角色的关系。"
+      },
+      "user_role_assign": {
+        "name": "分配用户角色",
+        "description": "允许为用户分配角色。"
+      },
+      "role_read": {
+        "name": "查看角色",
+        "description": "允许查看角色层级和详情。"
+      },
+      "role_create": {
+        "name": "创建角色",
+        "description": "允许创建角色。"
+      },
+      "role_update": {
+        "name": "更新角色",
+        "description": "允许更新角色。"
+      },
+      "role_delete": {
+        "name": "删除角色",
+        "description": "允许删除角色。"
+      },
+      "role_permission_read": {
+        "name": "查看角色权限",
+        "description": "允许查看角色与权限的绑定关系。"
+      },
+      "role_permission_assign": {
+        "name": "分配角色权限",
+        "description": "允许替换可管理角色的权限绑定。"
+      },
+      "permission_read": {
+        "name": "查看权限",
+        "description": "允许查看权限目录。"
+      },
+      "audit_log_read": {
+        "name": "查看审计日志",
+        "description": "允许查看审计日志。"
+      }
+    }
+  }
+}

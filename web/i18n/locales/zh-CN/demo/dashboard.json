@@ -1,0 +1,31 @@
+{
+  "dashboard": {
+    "overview": "概览",
+    "title": "仪表盘",
+    "description": "仪表盘现在只是应用工作区中的一个功能路由，这样后续的用户管理、设置等模块不会继承仪表盘特有的假设。",
+    "activeUsers": "活跃用户",
+    "activeUsersMeta": "本周增长 8.2%",
+    "mrr": "月经常性收入",
+    "mrrMeta": "近 7 天保持稳定",
+    "openTickets": "待处理工单",
+    "openTicketsMeta": "3 个标记为紧急",
+    "operationalSummary": "运营摘要",
+    "operationalSummaryDescription": "用于展示图表、关键指标和近期动向等高价值内容的紧凑区域。",
+    "live": "实时",
+    "conversion": "转化率",
+    "conversionMeta": "最近一次结账变更后有所提升。",
+    "trials": "试用",
+    "trialsMeta": "过去 48 小时新增 24 个。",
+    "churnRisk": "流失风险",
+    "churnRiskMeta": "4 个账号需要跟进。",
+    "recentActivity": "近期动态",
+    "recentActivityDescription": "这里聚焦动态流和快速操作。",
+    "updated": "已更新",
+    "activityApproved": "新组织已通过",
+    "activityApprovedMeta": "Atlas Studio 于 12 分钟前完成入驻。",
+    "activityBilling": "账单预警已解决",
+    "activityBillingMeta": "Northwind Analytics 已更新支付方式。",
+    "activityAudit": "权限审计已导出",
+    "activityAuditMeta": "运营团队下载了最新访问报告。"
+  }
+}

@@ -1,0 +1,13 @@
+packages:
+  - 'api'
+  - 'deploy/dev/sms-simulator'
+  - 'tests'
+  - 'web'
+  - 'packages/*'
+allowBuilds:
+  '@nestjs/core': true
+  '@prisma/client': true
+  '@prisma/engines': true
+  esbuild: true
+  prisma: true
+  sharp: true

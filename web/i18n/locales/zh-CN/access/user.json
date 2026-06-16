@@ -1,0 +1,74 @@
+{
+  "user": {
+    "filters": {
+      "searchPlaceholder": "搜索用户名、邮箱、手机号"
+    },
+    "actions": {
+      "batchLock": "批量锁定",
+      "batchUnlock": "批量解锁",
+      "batchEnable": "批量启用",
+      "batchDisable": "批量禁用"
+    },
+    "table": {
+      "selectPage": "选择当前页用户",
+      "selectUser": "选择 {name}"
+    },
+    "detail": {
+      "title": "用户详情",
+      "selectUser": "请选择用户"
+    },
+    "statusDialog": {
+      "enableTitle": "启用用户",
+      "disableTitle": "禁用用户",
+      "lockTitle": "锁定用户",
+      "unlockTitle": "解锁用户",
+      "enableVerb": "启用",
+      "disableVerb": "禁用",
+      "lockVerb": "锁定",
+      "unlockVerb": "解锁",
+      "confirmEnable": "确认启用",
+      "confirmDisable": "确认禁用",
+      "confirmLock": "确认锁定",
+      "confirmUnlock": "确认解锁",
+      "lockHint": "默认锁定 15 分钟。你也可以选择精确的日期和时间。",
+      "lockExpiration": "锁定到期时间",
+      "seconds": "秒",
+      "reason": "操作原因",
+      "reasonPlaceholder": "请输入{verb}原因",
+      "reasonRequired": "请输入操作原因。",
+      "invalidLockTime": "请选择有效的锁定到期时间。",
+      "lockTimeMustBeFuture": "锁定到期时间必须晚于当前时间。"
+    },
+    "notice": {
+      "rolesUpdated": "用户角色已更新。",
+      "statusEnabled": "用户已启用。",
+      "statusDisabled": "用户已禁用。",
+      "statusLocked": "用户已锁定。",
+      "statusUnlocked": "用户已解锁。",
+      "statusUnchanged": "用户状态未发生变化。",
+      "batchChanged": "实际变更 {count} 个用户。"
+    },
+    "validation": {
+      "selectUserFirst": "请先选择用户。",
+      "selectUsersFirst": "请先选择用户。",
+      "accessSnapshotUnavailable": "无法读取当前用户权限快照。",
+      "cannotModifyHigherRankUser": "不能修改最高角色等级高于你的用户。",
+      "cannotOperateHigherRankUser": "不能操作最高角色等级高于你的用户：{name}",
+      "cannotOperateSelf": "不能锁定或禁用自己的账号。",
+      "disabledUsersCannotBeLocked": "已禁用用户不能被锁定。",
+      "roleRankLimitAssignRemove": "只能分配或移除 rank 不高于 {rank} 的角色。",
+      "roleRankLimitRemove": "只能移除 rank 不高于 {rank} 的角色。",
+      "lastSuperAdminRoleRemovalBlocked": "不能移除该用户的超级管理员角色，因为这是系统中唯一的超级管理员。"
+    },
+    "name": "用户名",
+    "email": "邮箱",
+    "phone": "手机号",
+    "status": "状态",
+    "createdAt": "创建时间",
+    "updatedAt": "更新时间",
+    "info": "用户信息",
+    "contact": "邮箱 / 手机号",
+    "basicInfo": "基础信息",
+    "empty": "暂无用户"
+  }
+}

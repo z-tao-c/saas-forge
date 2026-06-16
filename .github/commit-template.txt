@@ -1,0 +1,45 @@
+# type(scope): subject
+#
+# type:
+#   feat      new feature
+#   fix       bug fix
+#   refactor  code refactor without behavior changes
+#   test      tests
+#   docs      documentation
+#   style     formatting / styling only
+#   chore     tooling, dependencies, scaffolding, maintenance
+#   perf      performance improvement
+#   ci        CI/CD changes
+#
+# common scopes:
+#   api
+#   web
+#   auth
+#   rbac
+#   cache
+#   database
+#   contracts
+#   e2e
+#   i18n
+#   deploy
+#   docker
+#   test
+#   ci
+#
+# examples:
+#   feat(auth): add email login
+#   fix(e2e): scope role delete button locator
+#   refactor(cache): move e2e cache to redis
+#   test(rbac): add permission inheritance cases
+#
+# subject:
+#   - use imperative mood
+#   - keep under 72 characters if possible
+#   - do not end with a period
+#
+# body:
+#   - leave one blank line before body
+#   - explain why, not only what
+#
+# breaking change:
+#   feat(api)!: redesign permission response

@@ -1,0 +1,29 @@
+{
+  "name": "@saas-forge/tests",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "pnpm run test:api && pnpm run test:web",
+    "test:api": "playwright test --config e2e/api/playwright.config.ts",
+    "test:web": "playwright test --config e2e/web/playwright.config.ts",
+    "test:api:ui": "playwright test --config e2e/api/playwright.config.ts --ui",
+    "test:web:ui": "playwright test --config e2e/web/playwright.config.ts --ui",
+    "test:web:debug": "playwright test --config e2e/web/playwright.config.ts --debug",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@saas-forge/contracts": "workspace:*",
+    "@saas-forge/database": "workspace:*"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@testcontainers/postgresql": "^11.14.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "ioredis": "^5.10.1",
+    "testcontainers": "^11.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3"
+  }
+}

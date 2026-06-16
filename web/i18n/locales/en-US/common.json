@@ -1,0 +1,125 @@
+{
+  "common": {
+    "app": {
+      "name": "SAAS FORGE",
+      "workspace": "Workspace",
+      "adminWorkspace": "Admin Workspace",
+      "controlCenter": "Control Center",
+      "guest": "Guest"
+    },
+    "language": {
+      "select": "Select language",
+      "title": "Language",
+      "description": "Choose the display language for this browser."
+    },
+    "theme": {
+      "title": "Theme",
+      "description": "Choose the application theme style.",
+      "darkPro": "Dark Pro",
+      "darkProDescription": "Calm dark workspace",
+      "lightPro": "Light Pro",
+      "lightProDescription": "Clean light workspace",
+      "system": "System",
+      "systemDescription": "Follow system theme"
+    },
+    "menuLayout": {
+      "title": "Menu layout",
+      "description": "Switch between sidebar and top navigation.",
+      "sidebar": "Sidebar",
+      "topbar": "Top menu"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "close": "Close dialog",
+      "confirm": "Confirm",
+      "delete": "Delete",
+      "edit": "Edit",
+      "reset": "Reset",
+      "save": "Save",
+      "submit": "Submit",
+      "retry": "Retry",
+      "refresh": "Refresh",
+      "previous": "Previous",
+      "next": "Next",
+      "prev": "Prev",
+      "clearAll": "Clear all",
+      "loading": "Loading...",
+      "submitting": "Submitting...",
+      "saving": "Saving...",
+      "pleaseWait": "Please wait...",
+      "title": "Actions",
+      "search": "Search",
+      "batchActions": "Batch actions"
+    },
+    "table": {
+      "empty": "No data found.",
+      "page": "Page {page} / {pageCount}",
+      "total": "{total} total",
+      "rows": "Rows",
+      "perPage": "{count} / page"
+    },
+    "status": {
+      "active": "Active",
+      "locked": "Locked",
+      "disabled": "Disabled",
+      "all": "All statuses"
+    },
+    "value": {
+      "none": "None",
+      "noDescription": "No description",
+      "oneOrMore": "one or more"
+    },
+    "profile": {
+      "accountCenter": "Account Center",
+      "title": "My profile",
+      "description": "Manage your personal information, preferences, account security, and access overview.",
+      "loading": "Loading profile...",
+      "loadFailed": "Profile failed to load.",
+      "avatarAlt": "Profile avatar",
+      "changeAvatar": "Change avatar",
+      "unnamedUser": "Unnamed user",
+      "noRole": "No role",
+      "emailNotSet": "Email not set",
+      "phoneNotSet": "Phone not set",
+      "editProfile": "Edit profile",
+      "preferences": "Preferences",
+      "preferencesDescription": "Customize your workspace experience.",
+      "security": "Security",
+      "securityDescription": "Manage your account protection.",
+      "changePassword": "Change password",
+      "changePasswordDescription": "Update your password regularly.",
+      "thirdPartyLogin": "Third-party login",
+      "thirdPartyLoginDescription": "Manage connected OAuth sign-in providers.",
+      "accessOverview": "Access overview",
+      "accessOverviewDescription": "View your roles and effective permission level.",
+      "currentRole": "Current role",
+      "highestRank": "Highest rank",
+      "rank": "Rank {rank}",
+      "noRoleAssigned": "No role assigned."
+    },
+    "shell": {
+      "openSidebar": "Open sidebar",
+      "closeSidebarOverlay": "Close sidebar overlay",
+      "expandSidebar": "Expand sidebar",
+      "collapseSidebar": "Collapse sidebar",
+      "admin": "Admin",
+      "access": "Access",
+      "menusPermissionHint": "Menus are filtered by current permissions.",
+      "profile": "Profile",
+      "logout": "Logout",
+      "logoutFailed": "Logout failed!",
+      "aboutSystem": "About system",
+      "loadingPermission": "Permission snapshot failed to load.",
+      "about": "About",
+      "closeAbout": "Close about system dialog",
+      "systemName": "System name",
+      "version": "Version",
+      "buildTime": "Build time",
+      "runtime": "Runtime"
+    },
+    "change": {
+      "added": "Added",
+      "removed": "Removed"
+    }
+  }
+}

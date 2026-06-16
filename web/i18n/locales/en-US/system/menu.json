@@ -1,0 +1,15 @@
+{
+  "menu": {
+    "dashboard": "Dashboard",
+    "access": {
+      "label": "Access Control",
+      "userManagement": "User Management",
+      "roleManagement": "Role Management",
+      "permissionManagement": "Permission Management"
+    },
+    "system": {
+      "label": "System",
+      "auditLogs": "Audit Logs"
+    }
+  }
+}

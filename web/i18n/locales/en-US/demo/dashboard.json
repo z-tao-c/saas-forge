@@ -1,0 +1,31 @@
+{
+  "dashboard": {
+    "overview": "Overview",
+    "title": "Dashboard",
+    "description": "Dashboard is just one feature route inside the app workspace now. That keeps future modules like user management or settings from inheriting dashboard-specific assumptions.",
+    "activeUsers": "Active Users",
+    "activeUsersMeta": "Growth up 8.2% this week",
+    "mrr": "MRR",
+    "mrrMeta": "Stable over the last 7 days",
+    "openTickets": "Open Tickets",
+    "openTicketsMeta": "3 marked urgent",
+    "operationalSummary": "Operational summary",
+    "operationalSummaryDescription": "A compact space for high-signal content like charts, KPIs, and recent movement.",
+    "live": "Live",
+    "conversion": "Conversion",
+    "conversionMeta": "Up after the latest checkout change.",
+    "trials": "Trials",
+    "trialsMeta": "24 started in the past 48 hours.",
+    "churnRisk": "Churn Risk",
+    "churnRiskMeta": "Accounts flagged for follow-up.",
+    "recentActivity": "Recent activity",
+    "recentActivityDescription": "Keep this area focused on feed-style updates and quick actions.",
+    "updated": "Updated",
+    "activityApproved": "New organization approved",
+    "activityApprovedMeta": "Atlas Studio completed onboarding 12 minutes ago.",
+    "activityBilling": "Billing warning resolved",
+    "activityBillingMeta": "Payment method updated for Northwind Analytics.",
+    "activityAudit": "Permission audit exported",
+    "activityAuditMeta": "Operations team downloaded the latest access report."
+  }
+}

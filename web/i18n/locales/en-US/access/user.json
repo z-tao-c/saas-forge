@@ -1,0 +1,74 @@
+{
+  "user": {
+    "filters": {
+      "searchPlaceholder": "Search username, email, phone"
+    },
+    "actions": {
+      "batchLock": "Batch lock",
+      "batchUnlock": "Batch unlock",
+      "batchEnable": "Batch enable",
+      "batchDisable": "Batch disable"
+    },
+    "table": {
+      "selectPage": "Select users on this page",
+      "selectUser": "Select {name}"
+    },
+    "detail": {
+      "title": "User details",
+      "selectUser": "Select a user"
+    },
+    "statusDialog": {
+      "enableTitle": "Enable user",
+      "disableTitle": "Disable user",
+      "lockTitle": "Lock user",
+      "unlockTitle": "Unlock user",
+      "enableVerb": "enable",
+      "disableVerb": "disable",
+      "lockVerb": "lock",
+      "unlockVerb": "unlock",
+      "confirmEnable": "Confirm enable",
+      "confirmDisable": "Confirm disable",
+      "confirmLock": "Confirm lock",
+      "confirmUnlock": "Confirm unlock",
+      "lockHint": "Default lock duration is 15 minutes. You can also choose an exact date and time.",
+      "lockExpiration": "Lock expiration time",
+      "seconds": "Seconds",
+      "reason": "Operation reason",
+      "reasonPlaceholder": "Enter {verb} reason",
+      "reasonRequired": "Enter Actions reason.",
+      "invalidLockTime": "Select a valid lock expiration time.",
+      "lockTimeMustBeFuture": "The lock expiration time must be later than now."
+    },
+    "notice": {
+      "rolesUpdated": "User roles updated.",
+      "statusEnabled": "User enabled.",
+      "statusDisabled": "User disabled.",
+      "statusLocked": "User locked.",
+      "statusUnlocked": "User unlocked.",
+      "statusUnchanged": "User status did not change.",
+      "batchChanged": "Actually changed {count} users."
+    },
+    "validation": {
+      "selectUserFirst": "Please select a user first.",
+      "selectUsersFirst": "Please select users first.",
+      "accessSnapshotUnavailable": "Unable to read the current user access snapshot.",
+      "cannotModifyHigherRankUser": "Cannot modify a user whose highest role rank is higher than yours.",
+      "cannotOperateHigherRankUser": "Cannot operate on a user whose highest role rank is higher than yours: {name}",
+      "cannotOperateSelf": "You cannot lock or disable your own account.",
+      "disabledUsersCannotBeLocked": "Disabled users cannot be locked.",
+      "roleRankLimitAssignRemove": "You can only assign or remove roles with rank no higher than {rank}.",
+      "roleRankLimitRemove": "You can only remove roles with rank no higher than {rank}.",
+      "lastSuperAdminRoleRemovalBlocked": "Cannot remove the Super Admin role from this user because this is the only Super Admin in the system."
+    },
+    "name": "Username",
+    "email": "Email",
+    "phone": "Phone",
+    "status": "Status",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at",
+    "info": "User info",
+    "contact": "Email / Phone",
+    "basicInfo": "Basic info",
+    "empty": "No users"
+  }
+}

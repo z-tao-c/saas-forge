@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.turbo/
+.next/
+dist/
+coverage/
+generated/
+test-results/
+playwright-report/
+blob-report/
+**/dist/
+**/.next/
+**/coverage/
+**/test-results/
+**/playwright-report/
+**/blob-report/
+
+# vscode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# TypeScript
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.test
+!web/.env.test
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local tooling / editor caches
+.cache/
+.vercel/
+.idea/
+local-data/
+
+# Temp files
+_tmp_*

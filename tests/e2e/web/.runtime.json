@@ -1,0 +1,6 @@
+{
+  "apiOrigin": "http://127.0.0.1:4000",
+  "databaseUrl": "postgresql://postgres:postgres@localhost:32789/test_db",
+  "redisUrl": "redis://localhost:32790/0",
+  "webOrigin": "http://127.0.0.1:3000"
+}

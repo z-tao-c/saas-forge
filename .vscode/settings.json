@@ -1,0 +1,4 @@
+{
+  "jest.rootPath": "api",
+  "jest.jestCommandLine": "pnpm test -- --passWithNoTests"
+}

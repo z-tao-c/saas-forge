@@ -1,0 +1,77 @@
+{
+  "name": "@saas-forge/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./access": {
+      "types": "./dist/access/index.d.ts",
+      "require": "./dist/access/index.js",
+      "default": "./dist/access/index.js"
+    },
+    "./authz": {
+      "types": "./dist/authz/index.d.ts",
+      "require": "./dist/authz/index.js",
+      "default": "./dist/authz/index.js"
+    },
+    "./audit": {
+      "types": "./dist/audit/index.d.ts",
+      "require": "./dist/audit/index.js",
+      "default": "./dist/audit/index.js"
+    },
+    "./access/user-access-snapshot": {
+      "types": "./dist/access/user-access-snapshot/index.d.ts",
+      "require": "./dist/access/user-access-snapshot/index.js",
+      "default": "./dist/access/user-access-snapshot/index.js"
+    },
+    "./access/permission": {
+      "types": "./dist/access/permission/index.d.ts",
+      "require": "./dist/access/permission/index.js",
+      "default": "./dist/access/permission/index.js"
+    },
+    "./access/role": {
+      "types": "./dist/access/role/index.d.ts",
+      "require": "./dist/access/role/index.js",
+      "default": "./dist/access/role/index.js"
+    },
+    "./access/user": {
+      "types": "./dist/access/user/index.d.ts",
+      "require": "./dist/access/user/index.js",
+      "default": "./dist/access/user/index.js"
+    },
+    "./access/profile": {
+      "types": "./dist/access/profile/index.d.ts",
+      "require": "./dist/access/profile/index.js",
+      "default": "./dist/access/profile/index.js"
+    },
+    "./error": {
+      "types": "./dist/error/index.d.ts",
+      "require": "./dist/error/index.js",
+      "default": "./dist/error/index.js"
+    },
+    "./menu": {
+      "types": "./dist/menu/index.d.ts",
+      "require": "./dist/menu/index.js",
+      "default": "./dist/menu/index.js"
+    },
+    "./health": {
+      "types": "./dist/health/index.d.ts",
+      "require": "./dist/health/index.js",
+      "default": "./dist/health/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint . --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  }
+}

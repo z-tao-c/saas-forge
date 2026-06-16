@@ -1,0 +1,2 @@
+export const AUDIT_PERMISSION_DIFF_ROLE_RANK_THRESHOLD = 70;
+export const SELF_RESOURCE_ID = 'self';

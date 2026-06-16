@@ -1,0 +1,38 @@
+{
+  "name": "@saas-forge/database",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint . --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate --config drizzle.config.ts",
+    "db:migrate:dev": "cross-env NODE_ENV=development drizzle-kit migrate --config drizzle.config.ts",
+    "db:migrate:prod": "cross-env NODE_ENV=production drizzle-kit migrate --config drizzle.config.ts",
+    "db:pull:dev": "cross-env NODE_ENV=development drizzle-kit pull --config drizzle.config.ts",
+    "db:push": "drizzle-kit push --config drizzle.config.ts",
+    "db:seed:permissions": "tsx src/seed/seedPermission.ts",
+    "db:seed:menus": "tsx src/seed/seedMenu.ts",
+    "db:studio": "drizzle-kit studio --config drizzle.config.ts"
+  },
+  "dependencies": {
+    "@saas-forge/contracts": "workspace:*",
+    "@saas-forge/shared": "workspace:*",
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.20.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.4"
+  }
+}

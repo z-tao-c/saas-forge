@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "filters": {
+      "searchPlaceholder": "搜索操作者、动作、资源、Trace ID",
+      "allActorTypes": "全部操作者类型",
+      "allActions": "全部动作",
+      "allResourceTypes": "全部资源类型",
+      "allOutcomes": "全部结果",
+      "advanced": "筛选",
+      "advancedActive": "{count} 个筛选"
+    },
+    "detail": {
+      "title": "审计日志详情",
+      "selectLog": "请选择审计日志",
+      "basicInfo": "基础信息",
+      "requestInfo": "请求信息"
+    },
+    "actorTypes": {
+      "user": "用户",
+      "system": "系统",
+      "api_key": "API Key",
+      "scheduler": "调度器"
+    },
+    "action": {
+      "auth": {
+        "login": "登录",
+        "logout": "退出登录",
+        "register": "注册",
+        "otp_verify": "验证 OTP",
+        "reset_password": "重置密码"
+      },
+      "role": {
+        "create": "创建角色",
+        "update": "更新角色",
+        "delete": "删除角色",
+        "reorder": "角色排序",
+        "assign_permission": "分配权限"
+      },
+      "user": {
+        "assign_role": "分配角色",
+        "update_status": "更新状态",
+        "assign_default_role": "分配默认角色",
+        "batch_update_status": "批量更新状态",
+        "update_username": "更新用户名",
+        "update_avatar": "更新头像"
+      }
+    },
+    "resourceTypes": {
+      "user": "用户",
+      "role": "角色",
+      "permission": "权限",
+      "auth": "认证"
+    },
+    "outcomes": {
+      "success": "成功",
+      "failure": "失败"
+    },
+    "actor": "操作者",
+    "actorId": "操作者 ID",
+    "actorType": "操作者类型",
+    "actionLabel": "动作",
+    "resource": "资源",
+    "resourceId": "资源 ID",
+    "resourceType": "资源类型",
+    "outcome": "结果",
+    "reason": "原因",
+    "message": "消息",
+    "metadata": "元数据",
+    "ipAddress": "IP 地址",
+    "traceId": "Trace ID",
+    "userAgent": "User agent",
+    "createdAt": "创建时间",
+    "empty": "暂无审计日志"
+  }
+}

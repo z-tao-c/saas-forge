@@ -1,0 +1,8 @@
+{
+  "extends": "../tooling/tsconfig/server.json",
+  "compilerOptions": {
+    "declaration": false,
+    "types": ["node", "@playwright/test"]
+  },
+  "include": ["e2e/**/*.ts", "support/**/*.ts"]
+}

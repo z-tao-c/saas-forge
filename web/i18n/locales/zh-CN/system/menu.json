@@ -1,0 +1,15 @@
+{
+  "menu": {
+    "dashboard": "仪表盘",
+    "access": {
+      "label": "访问控制",
+      "userManagement": "用户管理",
+      "roleManagement": "角色管理",
+      "permissionManagement": "权限管理"
+    },
+    "system": {
+      "label": "系统",
+      "auditLogs": "审计日志"
+    }
+  }
+}

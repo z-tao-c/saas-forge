@@ -1,0 +1,26 @@
+{
+  "extends": "./server.json",
+  "compilerOptions": {
+    "baseUrl": "../..",
+    "declaration": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "isolatedModules": true,
+    "rootDir": "../..",
+    "types": ["node", "jest"],
+    "paths": {
+      "@/*": ["api/*"],
+      "@saas-forge/contracts": ["packages/contracts/src/index.ts"],
+      "@saas-forge/contracts/*": ["packages/contracts/src/*"],
+      "@saas-forge/database": ["packages/database/src/index.ts"],
+      "@saas-forge/database/*": ["packages/database/src/*"],
+      "@saas-forge/shared": ["packages/shared/src/index.ts"],
+      "@saas-forge/shared/*": ["packages/shared/src/*"]
+    }
+  },
+  "include": [
+    "../../api/src/**/*.ts",
+    "../../api/test/**/*.ts",
+    "../../packages/*/src/**/*.ts"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "role": {
+    "actions": {
+      "root": "根角色",
+      "child": "子角色",
+      "deleteRole": "删除角色",
+      "assignRoles": "分配角色",
+      "saveRoles": "保存角色"
+    },
+    "tree": {
+      "title": "角色树",
+      "description": "选择角色以管理权限。",
+      "loading": "正在加载角色树...",
+      "empty": "暂无角色。"
+    },
+    "form": {
+      "addRootTitle": "新增根角色",
+      "addChildTitle": "在 {name} 下新增子角色",
+      "editTitle": "编辑 {name}"
+    },
+    "userAssignment": {
+      "availableRoles": "可选角色",
+      "totalRoles": "共 {total} 个角色",
+      "searchPlaceholder": "搜索角色名称、编码、描述",
+      "rank": "rank {rank}",
+      "selectedRoles": "已选角色",
+      "addedCount": "新增 {count}",
+      "removedCount": "移除 {count}",
+      "noRolesSelected": "未选择角色",
+      "removeRole": "移除角色",
+      "cannotRemoveHighRank": "不能移除高于你权限等级的角色",
+      "addedSummary": "新增：{names}",
+      "removedSummary": "移除：{names}",
+      "selectionUnchanged": "角色选择未变更"
+    },
+    "changeConfirm": {
+      "confirmHighRankRemoval": "确认移除高 rank 角色",
+      "confirmRoleChanges": "确认角色变更",
+      "highRankRemovalDescription": "本次变更会移除高 rank 角色。请确认权限降级符合预期。",
+      "roleChangesDescription": "保存前请确认角色和权限变更。",
+      "confirmSave": "确认保存",
+      "highRankRemoved": "将移除高 rank 角色",
+      "changeSummary": "变更摘要"
+    },
+    "confirm": {
+      "deleteRoleTitle": "删除 {name}？",
+      "deleteRoleMessage": "该角色将从角色树中移除。",
+      "deleteRoleWithPermissions": "该角色有 {count} 个权限绑定。继续操作会删除角色并移除这些角色权限绑定。"
+    },
+    "badges": {
+      "system": "系统"
+    },
+    "messages": {
+      "systemRolesCannotBeEdited": "系统角色不能编辑。"
+    },
+    "notice": {
+      "rootAdded": "根角色已新增。",
+      "childAdded": "子角色已新增。",
+      "roleUpdated": "角色已更新。",
+      "roleDeleted": "角色已删除。",
+      "roleOrderUpdated": "角色排序已更新。"
+    },
+    "validation": {
+      "nameRequired": "请输入角色名称。",
+      "codeRequired": "请输入角色编码。",
+      "rankNumber": "Rank 必须是有效数字。",
+      "rankInteger": "Rank 必须是整数。",
+      "rankRange": "Rank 必须在 {min} 到 {max} 之间。",
+      "selfParent": "角色不能成为自己的父级。",
+      "circular": "不允许出现循环角色关系。",
+      "duplicateCode": "当前页面数据中已存在该角色编码。",
+      "systemCannotDelete": "系统角色不能删除。",
+      "onlyLeafDelete": "只能删除叶子角色。",
+      "maxDepth": "角色树深度不能超过 {depth} 级。",
+      "snapshotUnavailable": "权限快照不可用。",
+      "rankLimit": "你只能{action} rank 不高于 {rank} 的角色。",
+      "setAction": "设置",
+      "createAction": "创建",
+      "noPermissionToManage": "你没有权限{action} {name}。",
+      "requestFailed": "角色请求失败。",
+      "roleTreeLoadFailed": "角色树加载失败。",
+      "selectRoleFirst": "请先选择角色。",
+      "onlySiblingReorder": "只能对同级角色排序。"
+    },
+    "empty": "暂无角色",
+    "name": "角色名称",
+    "code": "角色编码",
+    "rank": "Rank",
+    "description": "描述",
+    "info": "角色信息",
+    "all": "全部角色",
+    "unassigned": "未分配",
+    "entity": "角色"
+  }
+}

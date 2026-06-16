@@ -1,0 +1,134 @@
+{
+  "permission": {
+    "title": "Permissions",
+    "entity": "Permission",
+    "roleBindings": "{name} permission bindings",
+    "selectRoleHint": "Select a role to view permissions.",
+    "noRoleSelected": "No role selected.",
+    "loading": "Loading permissions...",
+    "empty": "No permissions",
+    "emptyForRole": "This role has no permissions.",
+    "previewFromRoles": "Permission preview (from roles)",
+    "management": {
+      "searchPlaceholder": "Search code or category"
+    },
+    "detail": {
+      "title": "Permission details",
+      "selectPermission": "Select a permission",
+      "basicInfo": "Basic info"
+    },
+    "actions": {
+      "batchDelete": "Batch delete",
+      "deleteSelected": "Delete selected",
+      "deletePermission": "Delete permission",
+      "savePermissions": "Save permissions"
+    },
+    "assignment": {
+      "title": "Assign permissions",
+      "titleWithRole": "Assign permissions to {name}",
+      "searchPlaceholder": "Search code or category",
+      "allCategories": "All categories",
+      "permissionCount": "{total} permissions",
+      "selectPage": "Select page",
+      "unselectPage": "Unselect page",
+      "empty": "No permissions found.",
+      "selectedCount": "Selected ({count})",
+      "noSelected": "No permissions selected.",
+      "selectionHint": "Selection is preserved across search, filters, and pages."
+    },
+    "confirm": {
+      "deleteTitle": "Confirm permission removal",
+      "deleteSelectedMessage": "Remove {count} permission bindings from this role?",
+      "deleteMessage": "Remove {name} from this role?"
+    },
+    "notice": {
+      "permissionsRemoved": "Selected permissions have been removed.",
+      "permissionRemoved": "Permission has been removed.",
+      "rolePermissionsUpdated": "Role permissions have been updated."
+    },
+    "validation": {
+      "listLoadFailed": "Permission list failed to load.",
+      "identityInvalid": "Permission identity is invalid.",
+      "selectRoleBeforeAdding": "Select a role before adding permissions.",
+      "selectPermissionBeforeBatchDelete": "Select at least one permission before batch delete.",
+      "selectRoleBeforeBatchDelete": "Select a role before batch delete.",
+      "selectRoleBeforeDeleting": "Select a role before deleting permissions."
+    },
+    "name": "Name",
+    "displayName": "Name",
+    "code": "Code",
+    "category": "Category",
+    "description": "Description",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at",
+    "action": "Action",
+    "categories": {
+      "audit": "Audit",
+      "permission": "Permission",
+      "role": "Role",
+      "user": "User"
+    },
+    "codes": {
+      "user_create": {
+        "name": "Create user",
+        "description": "Allows creating users."
+      },
+      "user_read": {
+        "name": "View users",
+        "description": "Allows viewing user lists, profiles, and access assignments."
+      },
+      "user_update": {
+        "name": "Update user",
+        "description": "Allows updating user profile metadata."
+      },
+      "user_update_status": {
+        "name": "Update user status",
+        "description": "Allows enabling, disabling, locking, and unlocking users."
+      },
+      "user_delete": {
+        "name": "Delete user",
+        "description": "Allows deleting users."
+      },
+      "user_role_read": {
+        "name": "View user roles",
+        "description": "Allows viewing user-role relationships."
+      },
+      "user_role_assign": {
+        "name": "Assign user roles",
+        "description": "Allows assigning roles to users."
+      },
+      "role_read": {
+        "name": "View roles",
+        "description": "Allows viewing role hierarchy and details."
+      },
+      "role_create": {
+        "name": "Create role",
+        "description": "Allows creating roles."
+      },
+      "role_update": {
+        "name": "Update role",
+        "description": "Allows updating roles."
+      },
+      "role_delete": {
+        "name": "Delete role",
+        "description": "Allows deleting roles."
+      },
+      "role_permission_read": {
+        "name": "View role permissions",
+        "description": "Allows viewing role-permission bindings."
+      },
+      "role_permission_assign": {
+        "name": "Assign role permissions",
+        "description": "Allows replacing permission bindings on manageable roles."
+      },
+      "permission_read": {
+        "name": "View permissions",
+        "description": "Allows viewing the permission catalog."
+      },
+      "audit_log_read": {
+        "name": "View audit logs",
+        "description": "Allows viewing audit logs."
+      }
+    }
+  }
+}

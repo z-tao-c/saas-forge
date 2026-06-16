@@ -1,0 +1,63 @@
+{
+  "validation": {
+    "request_body_valid_json": "请求体必须是有效的 JSON",
+    "zod": {
+      "invalid_type": "类型无效",
+      "too_big": "值过大",
+      "too_small": "值过小",
+      "invalid_format": "格式无效",
+      "invalid_value": "值无效",
+      "custom": "值无效"
+    },
+    "failed": "校验失败",
+    "type": {
+      "invalid": "{field}类型无效。"
+    },
+    "string": {
+      "maxLength": "{field}长度不能超过 {maxLength}。",
+      "minLength": "{field}长度不能少于 {minLength}。",
+      "exactLength": "{field}长度必须等于 {length}。",
+      "invalidFormat": "{field}格式无效。",
+      "email": "{field}必须是有效的邮箱地址。",
+      "url": "{field}必须是有效的 URL。",
+      "uuid": "{field}必须是有效的 UUID。",
+      "regex": "{field}格式无效。"
+    },
+    "number": {
+      "max": "{field}必须小于或等于 {maximum}。",
+      "min": "{field}必须大于或等于 {minimum}。",
+      "multipleOf": "{field}必须是 {divisor} 的倍数。"
+    },
+    "date": {
+      "max": "{field}不能晚于 {maximum}。",
+      "min": "{field}不能早于 {minimum}。"
+    },
+    "array": {
+      "maxItems": "{field}最多只能包含 {maxItems} 项。",
+      "minItems": "{field}至少需要包含 {minItems} 项。",
+      "exactItems": "{field}必须包含 {items} 项。"
+    },
+    "set": {
+      "maxItems": "{field}最多只能包含 {maxItems} 项。",
+      "minItems": "{field}至少需要包含 {minItems} 项。",
+      "exactItems": "{field}必须包含 {items} 项。"
+    },
+    "value": {
+      "max": "{field}过大。",
+      "min": "{field}过小。",
+      "invalid": "{field}必须是以下值之一：{values}。"
+    },
+    "object": {
+      "unrecognizedKeys": "{field}包含无法识别的键：{keys}。",
+      "invalidKey": "{field}包含无效的键。"
+    },
+    "collection": {
+      "invalidElement": "{field}包含无效元素。"
+    },
+    "union": {
+      "invalid": "{field}不符合任何允许的结构。"
+    },
+    "custom": "{field}无效。",
+    "required": "{field}不能为空。"
+  }
+}

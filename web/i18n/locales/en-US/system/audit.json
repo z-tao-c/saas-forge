@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "filters": {
+      "searchPlaceholder": "Search actor, action, resource, trace",
+      "allActorTypes": "All actor types",
+      "allActions": "All actions",
+      "allResourceTypes": "All resource types",
+      "allOutcomes": "All outcomes",
+      "advanced": "Filters",
+      "advancedActive": "{count} filters"
+    },
+    "detail": {
+      "title": "Audit log details",
+      "selectLog": "Select an audit log",
+      "basicInfo": "Basic info",
+      "requestInfo": "Request info"
+    },
+    "actorTypes": {
+      "user": "User",
+      "system": "System",
+      "api_key": "API key",
+      "scheduler": "Scheduler"
+    },
+    "action": {
+      "auth": {
+        "login": "Login",
+        "logout": "Logout",
+        "register": "Register",
+        "otp_verify": "Verify OTP",
+        "reset_password": "Reset password"
+      },
+      "role": {
+        "create": "Create role",
+        "update": "Update role",
+        "delete": "Delete role",
+        "reorder": "Reorder roles",
+        "assign_permission": "Assign permissions"
+      },
+      "user": {
+        "assign_role": "Assign role",
+        "update_status": "Update status",
+        "assign_default_role": "Assign default role",
+        "batch_update_status": "Batch update status",
+        "update_username": "Update username",
+        "update_avatar": "Update avatar"
+      }
+    },
+    "resourceTypes": {
+      "user": "User",
+      "role": "Role",
+      "permission": "Permission",
+      "auth": "Authentication"
+    },
+    "outcomes": {
+      "success": "Success",
+      "failure": "Failure"
+    },
+    "actor": "Actor",
+    "actorId": "Actor ID",
+    "actorType": "Actor type",
+    "actionLabel": "Action",
+    "resource": "Resource",
+    "resourceId": "Resource ID",
+    "resourceType": "Resource type",
+    "outcome": "Outcome",
+    "reason": "Reason",
+    "message": "Message",
+    "metadata": "Metadata",
+    "ipAddress": "IP address",
+    "traceId": "Trace ID",
+    "userAgent": "User agent",
+    "createdAt": "Created at",
+    "empty": "No audit logs"
+  }
+}

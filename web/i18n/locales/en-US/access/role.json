@@ -1,0 +1,95 @@
+{
+  "role": {
+    "actions": {
+      "root": "Root",
+      "child": "Child",
+      "deleteRole": "Delete role",
+      "assignRoles": "Assign roles",
+      "saveRoles": "Save roles"
+    },
+    "tree": {
+      "title": "Role tree",
+      "description": "Select a role to manage permissions.",
+      "loading": "Loading role tree...",
+      "empty": "No roles found."
+    },
+    "form": {
+      "addRootTitle": "Add root role",
+      "addChildTitle": "Add child role under {name}",
+      "editTitle": "Edit {name}"
+    },
+    "userAssignment": {
+      "availableRoles": "Available roles",
+      "totalRoles": "Total {total} roles",
+      "searchPlaceholder": "Search role name, code, description",
+      "rank": "rank {rank}",
+      "selectedRoles": "Selected roles",
+      "addedCount": "Added {count}",
+      "removedCount": "Removed {count}",
+      "noRolesSelected": "No roles selected",
+      "removeRole": "Remove role",
+      "cannotRemoveHighRank": "Cannot remove roles with rank higher than yours",
+      "addedSummary": "Added: {names}",
+      "removedSummary": "Removed: {names}",
+      "selectionUnchanged": "Role selection unchanged"
+    },
+    "changeConfirm": {
+      "confirmHighRankRemoval": "Confirm high-rank role removal",
+      "confirmRoleChanges": "Confirm role changes",
+      "highRankRemovalDescription": "This change removes high-rank roles. Confirm the permission downgrade is expected.",
+      "roleChangesDescription": "Confirm the role and permission changes before saving.",
+      "confirmSave": "Confirm save",
+      "highRankRemoved": "High-rank roles will be removed",
+      "changeSummary": "Change summary"
+    },
+    "confirm": {
+      "deleteRoleTitle": "Delete {name}?",
+      "deleteRoleMessage": "This role will be removed from the role tree.",
+      "deleteRoleWithPermissions": "This role has {count} permission bindings. Continuing will delete the role and remove those role-permission bindings."
+    },
+    "badges": {
+      "system": "System"
+    },
+    "messages": {
+      "systemRolesCannotBeEdited": "System roles cannot be edited."
+    },
+    "notice": {
+      "rootAdded": "Root role has been added.",
+      "childAdded": "Child role has been added.",
+      "roleUpdated": "Role has been updated.",
+      "roleDeleted": "Role has been deleted.",
+      "roleOrderUpdated": "Role order has been updated."
+    },
+    "validation": {
+      "nameRequired": "Role name is required.",
+      "codeRequired": "Role code is required.",
+      "rankNumber": "Rank must be a valid number.",
+      "rankInteger": "Rank must be an integer.",
+      "rankRange": "Rank must be between {min} and {max}.",
+      "selfParent": "A role cannot become its own parent.",
+      "circular": "Circular role relationships are not allowed.",
+      "duplicateCode": "Role code already exists in the current page data.",
+      "systemCannotDelete": "System roles cannot be deleted.",
+      "onlyLeafDelete": "Only leaf roles can be deleted.",
+      "maxDepth": "Role tree depth cannot exceed {depth} levels.",
+      "snapshotUnavailable": "Permission snapshot is unavailable.",
+      "rankLimit": "You can only {action} roles with rank {rank} or lower.",
+      "setAction": "set",
+      "createAction": "create",
+      "noPermissionToManage": "You have no permission to {action} {name}.",
+      "requestFailed": "Role request failed.",
+      "roleTreeLoadFailed": "Role tree failed to load.",
+      "selectRoleFirst": "Select a role first.",
+      "onlySiblingReorder": "Only sibling roles can be reordered."
+    },
+    "empty": "No roles",
+    "name": "Role name",
+    "code": "Role code",
+    "rank": "Rank",
+    "description": "Description",
+    "info": "Role info",
+    "all": "All roles",
+    "unassigned": "Unassigned",
+    "entity": "Role"
+  }
+}

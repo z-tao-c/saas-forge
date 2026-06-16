@@ -1,0 +1,125 @@
+{
+  "common": {
+    "app": {
+      "name": "SAAS FORGE",
+      "workspace": "工作台",
+      "adminWorkspace": "管理工作区",
+      "controlCenter": "控制中心",
+      "guest": "访客"
+    },
+    "language": {
+      "select": "选择语言",
+      "title": "语言",
+      "description": "选择此浏览器使用的显示语言。"
+    },
+    "theme": {
+      "title": "主题",
+      "description": "选择应用界面的主题风格。",
+      "darkPro": "深色",
+      "darkProDescription": "沉稳的深色工作区",
+      "lightPro": "浅色",
+      "lightProDescription": "清爽的浅色工作区",
+      "system": "跟随系统",
+      "systemDescription": "跟随系统主题"
+    },
+    "menuLayout": {
+      "title": "菜单布局",
+      "description": "在侧边栏和顶部导航之间切换。",
+      "sidebar": "侧边栏",
+      "topbar": "顶部菜单"
+    },
+    "actions": {
+      "cancel": "取消",
+      "close": "关闭弹窗",
+      "confirm": "确认",
+      "delete": "删除",
+      "edit": "编辑",
+      "reset": "重置",
+      "save": "保存",
+      "submit": "提交",
+      "retry": "重试",
+      "refresh": "刷新",
+      "previous": "上一页",
+      "next": "下一页",
+      "prev": "上一页",
+      "clearAll": "清空全部",
+      "loading": "加载中...",
+      "submitting": "提交中...",
+      "saving": "保存中...",
+      "pleaseWait": "请稍候...",
+      "title": "操作",
+      "search": "搜索",
+      "batchActions": "批量操作"
+    },
+    "table": {
+      "empty": "暂无数据。",
+      "page": "第 {page} / {pageCount} 页",
+      "total": "共 {total} 条",
+      "rows": "行数",
+      "perPage": "{count} 条/页"
+    },
+    "status": {
+      "active": "启用",
+      "locked": "锁定",
+      "disabled": "禁用",
+      "all": "全部状态"
+    },
+    "value": {
+      "none": "无",
+      "noDescription": "暂无描述",
+      "oneOrMore": "一个或多个"
+    },
+    "profile": {
+      "accountCenter": "账号中心",
+      "title": "我的资料",
+      "description": "管理个人信息、偏好设置、账号安全和访问概览。",
+      "loading": "正在加载资料...",
+      "loadFailed": "资料加载失败。",
+      "avatarAlt": "用户头像",
+      "changeAvatar": "更换头像",
+      "unnamedUser": "未命名用户",
+      "noRole": "暂无角色",
+      "emailNotSet": "未设置邮箱",
+      "phoneNotSet": "未设置手机",
+      "editProfile": "编辑资料",
+      "preferences": "偏好设置",
+      "preferencesDescription": "自定义你的工作区体验。",
+      "security": "安全",
+      "securityDescription": "管理你的账号保护方式。",
+      "changePassword": "修改密码",
+      "changePasswordDescription": "定期更新你的密码。",
+      "thirdPartyLogin": "第三方登录",
+      "thirdPartyLoginDescription": "管理已连接的 OAuth 登录提供方。",
+      "accessOverview": "访问概览",
+      "accessOverviewDescription": "查看你的角色和有效权限等级。",
+      "currentRole": "当前角色",
+      "highestRank": "最高等级",
+      "rank": "等级 {rank}",
+      "noRoleAssigned": "暂未分配角色。"
+    },
+    "shell": {
+      "openSidebar": "打开侧边栏",
+      "closeSidebarOverlay": "关闭侧边栏遮罩",
+      "expandSidebar": "展开侧边栏",
+      "collapseSidebar": "收起侧边栏",
+      "admin": "管理后台",
+      "access": "访问权限",
+      "menusPermissionHint": "菜单会根据当前权限自动过滤。",
+      "profile": "个人资料",
+      "logout": "退出登录",
+      "logoutFailed": "退出登录失败！",
+      "aboutSystem": "关于系统",
+      "loadingPermission": "权限快照加载失败。",
+      "about": "关于",
+      "closeAbout": "关闭关于系统弹窗",
+      "systemName": "系统名称",
+      "version": "版本",
+      "buildTime": "构建时间",
+      "runtime": "运行时"
+    },
+    "change": {
+      "added": "新增",
+      "removed": "移除"
+    }
+  }
+}
